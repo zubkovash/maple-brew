@@ -1,0 +1,297 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo img {
+    width: 250px;
+    height: auto;
+    object-fit: contain;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+    background-color: #f4f4f4; /* Светлый фон страницы */
+    line-height: 1.6;
+}
+
+/* --- ЦВЕТА (взяты из твоего макета) --- */
+:root {
+    --dark-blue: #1b3d5e; /* Цвет шапки, подвала и фона блоков */
+    --light-blue: #88b3dc; /* Цвет фона под блоками "О нас" */
+    --btn-color: #7d2d3d; /* Цвет кнопок */
+    --text-dark: #333;
+    --text-light: #fff;
+}
+
+/* --- ШАПКА --- */
+.header {
+    background-color: var(--dark-blue);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    color: var(--text-light);
+}
+
+.nav a {
+    color: var(--text-light);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.7;
+}
+
+.profile-circle {
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    border-radius: 50%;
+}
+
+/* --- БАННЕР --- */
+.hero {
+    width: 100%;
+    height: 500px; /* Высота баннера */
+    background-color: #222;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Чтобы картинка красиво заполняла блок */
+}
+
+/* --- ОБЩИЕ СТИЛИ ДЛЯ СЕКЦИЙ --- */
+.section-container {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Голубой фон для секции истории (как на скрине) */
+.bg-light-blue {
+    background-color: var(--light-blue);
+}
+
+/* Белая карточка с текстом внутри секции */
+.content-box {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 800px; /* Ограничиваем ширину текста */
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.content-box h2 {
+    color: var(--dark-blue);
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.content-box h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.content-box p {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* --- КНОПКИ --- */
+.btn-primary {
+    background-color: var(--btn-color);
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #5c1f2a;
+}
+
+/* --- АКЦИИ (Сетка карточек) --- */
+.promotions {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.promotions h2 {
+    color: var(--dark-blue);
+    margin-bottom: 30px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Адаптивная сетка */
+    gap: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* --- ПОДПИСКА --- */
+.newsletter {
+    background-color: var(--light-blue);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    color: var(--dark-blue);
+    margin-bottom: 20px;
+}
+
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.subscribe-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 20px;
+    font-family: inherit;
+}
+
+.footer {
+    /* Градиент как на макете (от темно-синего к чуть более светлому) */
+    background: linear-gradient(180deg, #162e4d 0%, #284f7c 100%);
+    color: #ffffff;
+    padding: 60px 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-container {
+    max-width: 800px; /* Ограничиваем ширину, чтобы контент был по центру */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* Сетка для адресов (2 колонки) */
+.footer-addresses {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 60px; /* Отступы: 20px по вертикали, 60px по горизонтали */
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.address-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.pin-icon {
+    flex-shrink: 0; /* Чтобы иконка не сжималась, если текст длинный */
+    color: #ffffff;
+}
+
+/* Белая линия */
+.footer-divider {
+    width: 70%; /* Длина линии */
+    border: none;
+    height: 2px;
+    background-color: #ffffff;
+    margin: 10px 0 30px;
+    opacity: 0.8;
+}
+
+/* Режим работы */
+.footer-hours {
+    margin-bottom: 40px;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+/* Соцсети (текстовые) */
+.footer-socials-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.socials-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 40px; /* Расстояние между словами vk tg inst */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Стили для текстовых ссылок соцсетей */
+.footer-socials a {
+    color: #ffffff;
+    text-decoration: none; /* Убираем подчеркивание */
+    font-size: 24px; /* Размер шрифта (чтобы выглядело крупно) */
+    font-weight: 700; /* Жирный шрифт */
+    text-transform: lowercase; /* Все буквы маленькие */
+    transition: opacity 0.3s; /* Плавное затухание при наведении */
+}
+
+.footer-socials a:hover {
+    opacity: 0.7; /* При наведении становятся чуть прозрачными */
+}
+
+/* Адаптив для мобильных телефонов */
+@media (max-width: 768px) {
+    .footer-addresses {
+        grid-template-columns: 1fr; /* На телефонах адреса в один столбик */
+        gap: 15px;
+    }
+    .footer-title {
+        font-size: 24px;
+    }
+    .footer-divider {
+        width: 90%;
+    }
+    .footer-socials {
+        gap: 25px; /* Чуть уменьшаем расстояние на телефонах */
+    }
+}
